@@ -2,8 +2,9 @@
 {
     public enum Specialties
     {
-        Strength,
-        Endurance,
-        Flexibility
+        GeneralFitness = 1,
+        Yoga = 2,
+        Nutrition = 3,
+        Crossfit = 4
     }
 }
