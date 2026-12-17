@@ -10,5 +10,6 @@
          public int MemberId { get; set; }
         public Plan Plan { get; set; }= default!;
          public int PlanId { get; set; }
+        public string Status => StartDate > DateTime.Now ? "Upcoming" : EndDate > DateTime.Now ? "Active" : "Expired";
     }
 }
