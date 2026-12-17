@@ -1,8 +1,15 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Dashboard";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="page-head">
+    <div>
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-sub">Gym Management System</p>
+    </div>
+</div>
+
+<div class="card-r" style="padding:22px">
+    <p>Session 3: the repository pattern, dependency injection, and the Plan edit page.</p>
+    <p><a class="btn-r btn-primary-r" asp-controller="Plan" asp-action="Index"><i class="bi bi-tags"></i> Open Plans</a></p>
 </div>

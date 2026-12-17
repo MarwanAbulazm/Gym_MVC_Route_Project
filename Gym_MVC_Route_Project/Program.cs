@@ -1,3 +1,7 @@
+using Gym_MVC_Route_Project.Data;
+using Gym_MVC_Route_Project.Repositories.Classes;
+using Gym_MVC_Route_Project.Repositories.Interfaces;
+
 namespace Gym_MVC_Route_Project
 {
     public class Program
@@ -8,6 +12,8 @@ namespace Gym_MVC_Route_Project
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
+            builder.Services.AddDbContext<GymDbContext>();
+            builder.Services.AddScoped<IPlanRepository, PlanRepository>();
 
             var app = builder.Build();
 
