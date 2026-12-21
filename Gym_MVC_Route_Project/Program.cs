@@ -1,6 +1,8 @@
 using Gym_MVC_Route_Project.Data;
 using Gym_MVC_Route_Project.Repositories.Classes;
 using Gym_MVC_Route_Project.Repositories.Interfaces;
+using Gym_MVC_Route_Project.Services.Implementation;
+using Gym_MVC_Route_Project.Services.Interfaces;
 
 namespace Gym_MVC_Route_Project
 {
@@ -14,6 +16,10 @@ namespace Gym_MVC_Route_Project
             builder.Services.AddControllersWithViews();
             builder.Services.AddDbContext<GymDbContext>();
             builder.Services.AddScoped<IPlanRepository, PlanRepository>();
+            builder.Services.AddScoped<IMemberShipRepository, MemberShipRepository>();
+            builder.Services.AddScoped<IMemberRepository, MemberRepository>();
+            builder.Services.AddScoped<IPlanService, PlanService>();
+            builder.Services.AddScoped<IMemberService, MemberService>();
 
             var app = builder.Build();
 

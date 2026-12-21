@@ -93,7 +93,7 @@ namespace Gym_MVC_Route_Project.Migrations
 
                     b.ToTable("Members", t =>
                         {
-                            t.HasCheckConstraint("Member_Email_FormatCheck", "Email like '_@_%._%'");
+                            t.HasCheckConstraint("Member_Email_FormatCheck", "Email like '%_@_%._%'");
 
                             t.HasCheckConstraint("Member_Phone_FormatCheck", "Len(Phone)=11 And (Phone like '010%' or Phone like '011%' or Phone like '012%' or Phone like '015%')");
                         });
@@ -294,7 +294,7 @@ namespace Gym_MVC_Route_Project.Migrations
 
                     b.ToTable("Trainers", t =>
                         {
-                            t.HasCheckConstraint("Trainer_Email_FormatCheck", "Email like '_@_%._%'");
+                            t.HasCheckConstraint("Trainer_Email_FormatCheck", "Email like '%_@_%._%'");
 
                             t.HasCheckConstraint("Trainer_Phone_FormatCheck", "Len(Phone)=11 And (Phone like '010%' or Phone like '011%' or Phone like '012%' or Phone like '015%')");
                         });

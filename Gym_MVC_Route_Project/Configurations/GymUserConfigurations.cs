@@ -15,7 +15,7 @@ namespace Gym_MVC_Route_Project.Configurations
             var entityName = typeof(T).Name;
             builder.ToTable(t =>
             {
-                t.HasCheckConstraint($"{entityName}_Email_FormatCheck", "Email like '_@_%._%'");
+                t.HasCheckConstraint($"{entityName}_Email_FormatCheck", "Email like '%_@_%._%'");
                 t.HasCheckConstraint($"{entityName}_Phone_FormatCheck", "Len(Phone)=11 And (Phone like '010%' or Phone like '011%' or Phone like '012%' or Phone like '015%')");
 
             });
